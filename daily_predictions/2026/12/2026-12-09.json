@@ -1,0 +1,159 @@
+{
+  "content_sha256": "d7c80a80a376727f2ffb931896ddcefc10e9c9374fef13c422912a143409133b",
+  "date_utc": "2026-12-09",
+  "metadata": {
+    "dry_run": false,
+    "model_version": "shield_v1",
+    "orders": [
+      {
+        "delta_value": 218.28236389160153,
+        "qty": 0.6376,
+        "side": "sell",
+        "symbol": "GLD"
+      },
+      {
+        "delta_value": 144.85745502319332,
+        "qty": 0.2243,
+        "side": "sell",
+        "symbol": "QQQ"
+      },
+      {
+        "delta_value": 84.48775812072756,
+        "qty": 0.6158,
+        "side": "sell",
+        "symbol": "USO"
+      },
+      {
+        "delta_value": 67.56530224914547,
+        "qty": 0.6137,
+        "side": "sell",
+        "symbol": "SHV"
+      },
+      {
+        "delta_value": 62.48105847167963,
+        "qty": 0.626,
+        "side": "sell",
+        "symbol": "FXE"
+      },
+      {
+        "delta_value": 37.834411399841294,
+        "qty": 0.417,
+        "side": "sell",
+        "symbol": "XLP"
+      },
+      {
+        "delta_value": 16.863458799552816,
+        "qty": 0.5609,
+        "side": "sell",
+        "symbol": "UUP"
+      },
+      {
+        "delta_value": 16.239840042114245,
+        "qty": 0.276,
+        "side": "sell",
+        "symbol": "BNO"
+      },
+      {
+        "delta_value": 16.2031677566529,
+        "qty": 0.3987,
+        "side": "sell",
+        "symbol": "SLV"
+      },
+      {
+        "delta_value": 13.162631847381679,
+        "qty": 0.5001,
+        "side": "sell",
+        "symbol": "DBA"
+      },
+      {
+        "delta_value": 453.3544064575195,
+        "qty": 0.6318,
+        "side": "buy",
+        "symbol": "SPY"
+      },
+      {
+        "delta_value": 52.76164870605471,
+        "qty": 0.5784,
+        "side": "buy",
+        "symbol": "IEF"
+      },
+      {
+        "delta_value": 35.40583093872071,
+        "qty": 0.1932,
+        "side": "buy",
+        "symbol": "XLV"
+      },
+      {
+        "delta_value": 27.99257916412347,
+        "qty": 0.2739,
+        "side": "buy",
+        "symbol": "USMV"
+      },
+      {
+        "delta_value": 25.438334242248576,
+        "qty": 0.2483,
+        "side": "buy",
+        "symbol": "FXF"
+      },
+      {
+        "delta_value": 23.598420443725654,
+        "qty": 0.2908,
+        "side": "buy",
+        "symbol": "TLT"
+      },
+      {
+        "delta_value": 19.03315711212158,
+        "qty": 0.1837,
+        "side": "buy",
+        "symbol": "LQD"
+      },
+      {
+        "delta_value": 16.745475556945784,
+        "qty": 0.2074,
+        "side": "buy",
+        "symbol": "GDX"
+      },
+      {
+        "delta_value": 13.13440659255982,
+        "qty": 0.3033,
+        "side": "buy",
+        "symbol": "XLU"
+      }
+    ],
+    "portfolio": {
+      "cash": 15.73,
+      "n_positions": 25,
+      "total_value": 29077.27528236389
+    }
+  },
+  "model_sha256": "319dd27c712d2a66cc67db60aedd08b7d0078258dc9004d421a89ba418ee0051",
+  "model_version": "shield_v1",
+  "publication_time_utc": "2026-12-09T19:31:39.351188Z",
+  "weights": {
+    "BNO": 0.043960010830186205,
+    "CPER": 0.04020373010658962,
+    "DBA": 0.04028018952964127,
+    "DBC": 0.04166568462212941,
+    "FXE": 0.03904207799672135,
+    "FXF": 0.03963194835704483,
+    "FXY": 0.03931592926570331,
+    "GDX": 0.03945025412602988,
+    "GLD": 0.03958851471334585,
+    "HYG": 0.0422184981223376,
+    "IEF": 0.0394604116867215,
+    "LQD": 0.03985032518461522,
+    "MUB": 0.039108220141511246,
+    "QQQ": 0.03943911680531848,
+    "SHV": 0.03932551470375565,
+    "SLV": 0.039974723717150204,
+    "SPY": 0.040268322752564784,
+    "TIP": 0.03944377245329565,
+    "TLT": 0.039883365267033864,
+    "USMV": 0.039625082885373426,
+    "USO": 0.0395605879770158,
+    "UUP": 0.03974488059835084,
+    "XLP": 0.03926292448701798,
+    "XLU": 0.040663034929095496,
+    "XLV": 0.03903287874145053
+  }
+}
