@@ -1,0 +1,165 @@
+{
+  "content_sha256": "375aa4ea8252521d93521728bca0b0ba5f84f79b14ef8c559aa0ff04aca262e5",
+  "date_utc": "2026-12-22",
+  "metadata": {
+    "dry_run": false,
+    "model_version": "shield_v1",
+    "orders": [
+      {
+        "delta_value": 315.8115653320312,
+        "qty": 0.4341,
+        "side": "sell",
+        "symbol": "SPY"
+      },
+      {
+        "delta_value": 98.76754838943488,
+        "qty": 0.9715,
+        "side": "sell",
+        "symbol": "FXF"
+      },
+      {
+        "delta_value": 97.16000591583257,
+        "qty": 0.9571,
+        "side": "sell",
+        "symbol": "USMV"
+      },
+      {
+        "delta_value": 70.1761713401794,
+        "qty": 0.8783,
+        "side": "sell",
+        "symbol": "TLT"
+      },
+      {
+        "delta_value": 41.12519620513917,
+        "qty": 0.6722,
+        "side": "sell",
+        "symbol": "BNO"
+      },
+      {
+        "delta_value": 30.59003705215453,
+        "qty": 0.2935,
+        "side": "sell",
+        "symbol": "TIP"
+      },
+      {
+        "delta_value": 23.71422830486294,
+        "qty": 0.8283,
+        "side": "sell",
+        "symbol": "DBC"
+      },
+      {
+        "delta_value": 22.57460727539057,
+        "qty": 0.2968,
+        "side": "sell",
+        "symbol": "HYG"
+      },
+      {
+        "delta_value": 21.132242317199783,
+        "qty": 0.3729,
+        "side": "sell",
+        "symbol": "FXY"
+      },
+      {
+        "delta_value": 20.398581726074248,
+        "qty": 0.1432,
+        "side": "sell",
+        "symbol": "USO"
+      },
+      {
+        "delta_value": 11.327167837905925,
+        "qty": 0.4429,
+        "side": "sell",
+        "symbol": "DBA"
+      },
+      {
+        "delta_value": 447.82696636962896,
+        "qty": 0.6705,
+        "side": "buy",
+        "symbol": "QQQ"
+      },
+      {
+        "delta_value": 132.60647896728508,
+        "qty": 0.4029,
+        "side": "buy",
+        "symbol": "GLD"
+      },
+      {
+        "delta_value": 58.19012857055658,
+        "qty": 0.6634,
+        "side": "buy",
+        "symbol": "XLP"
+      },
+      {
+        "delta_value": 48.986594784545865,
+        "qty": 0.6427,
+        "side": "buy",
+        "symbol": "GDX"
+      },
+      {
+        "delta_value": 33.08160877380367,
+        "qty": 0.1853,
+        "side": "buy",
+        "symbol": "XLV"
+      },
+      {
+        "delta_value": 27.299103173828183,
+        "qty": 0.3008,
+        "side": "buy",
+        "symbol": "IEF"
+      },
+      {
+        "delta_value": 17.724720547485287,
+        "qty": 0.1794,
+        "side": "buy",
+        "symbol": "FXE"
+      },
+      {
+        "delta_value": 13.691671266174223,
+        "qty": 0.1246,
+        "side": "buy",
+        "symbol": "SHV"
+      },
+      {
+        "delta_value": 12.35624894943232,
+        "qty": 0.3314,
+        "side": "buy",
+        "symbol": "SLV"
+      }
+    ],
+    "portfolio": {
+      "cash": 13.57,
+      "n_positions": 25,
+      "total_value": 28290.546711273193
+    }
+  },
+  "model_sha256": "319dd27c712d2a66cc67db60aedd08b7d0078258dc9004d421a89ba418ee0051",
+  "model_version": "shield_v1",
+  "publication_time_utc": "2026-12-22T19:31:32.544410Z",
+  "weights": {
+    "BNO": 0.043960010830186205,
+    "CPER": 0.04020373010658962,
+    "DBA": 0.04028018952964127,
+    "DBC": 0.04166568462212941,
+    "FXE": 0.03904207799672135,
+    "FXF": 0.03963194835704483,
+    "FXY": 0.03931592926570331,
+    "GDX": 0.03945025412602988,
+    "GLD": 0.03958851471334585,
+    "HYG": 0.0422184981223376,
+    "IEF": 0.0394604116867215,
+    "LQD": 0.03985032518461522,
+    "MUB": 0.039108220141511246,
+    "QQQ": 0.03943911680531848,
+    "SHV": 0.03932551470375565,
+    "SLV": 0.039974723717150204,
+    "SPY": 0.040268322752564784,
+    "TIP": 0.03944377245329565,
+    "TLT": 0.039883365267033864,
+    "USMV": 0.039625082885373426,
+    "USO": 0.0395605879770158,
+    "UUP": 0.03974488059835084,
+    "XLP": 0.03926292448701798,
+    "XLU": 0.040663034929095496,
+    "XLV": 0.03903287874145053
+  }
+}
